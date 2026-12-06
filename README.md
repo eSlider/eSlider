@@ -1,4 +1,4 @@
-### 2dph · 2★
+### 2dph 
 
 A fact brain. Claims live as graph nodes with evidence and confidence; answers come from deduction search over facts, info and the web, backed by hybrid RAG. Ships with its own ETL.
 
@@ -22,7 +22,7 @@ Markdown notes become a Neo4j knowledge graph plus Qdrant vectors; a Matrix bot 
 
 ---
 
-### go-onlyoffice · 2★
+### go-onlyoffice ·
 
 Typed Go client for the OnlyOffice Project Management API, plus an `oo` CLI for projects, tasks, milestones and CRM.
 
@@ -30,7 +30,7 @@ Typed Go client for the OnlyOffice Project Management API, plus an `oo` CLI for 
 
 ---
 
-### go-ollama · 2★
+### go-ollama 
 
 Go client for Ollama and Open WebUI: authenticated streaming, token callbacks, code-block extraction.
 
@@ -38,7 +38,7 @@ Go client for Ollama and Open WebUI: authenticated streaming, token callbacks, c
 
 ---
 
-### go-matrix-bot · 1★
+### go-matrix-bot 
 
 Matrix bots in Go with E2E encryption, Ollama-generated replies, and Gitea + OnlyOffice integrations.
 
@@ -46,7 +46,7 @@ Matrix bots in Go with E2E encryption, Ollama-generated replies, and Gitea + Onl
 
 ---
 
-### go-config · 1★
+### go-config 
 
 Env, YAML, INI and JSON config as Go structs: deep merge, key normalization, and a convert/get/merge CLI.
 
